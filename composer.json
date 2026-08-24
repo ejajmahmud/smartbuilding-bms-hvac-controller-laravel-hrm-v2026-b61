@@ -1,0 +1,8 @@
+{
+  "name": "enterprise/smartbuilding-bms-hvac-controller-laravel-hrm-v2026-b61",
+  "description": "Smart Building BMS Energy Optimization & HVAC Controller - PHP 8.3 / Laravel 11 & Blade Enterprise HRM & Payroll Suite",
+  "type": "project",
+  "require": {
+    "php": "^8.2"
+  }
+}
